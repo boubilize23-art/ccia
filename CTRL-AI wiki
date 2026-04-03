@@ -1,0 +1,296 @@
+# CTRL-AI Wiki — V7.0.0
+
+## Table of Contents
+1. [What Is CTRL-AI?](#what-is-ctrl-ai)
+2. [Three-Layer Architecture](#three-layer-architecture)
+3. [Quick Start Guide](#quick-start-guide)
+4. [Axiom Reference](#axiom-reference)
+5. [Command Reference](#command-reference)
+6. [Intelligent Activation Protocol](#intelligent-activation-protocol)
+7. [The Brain Pipeline](#the-brain-pipeline)
+8. [Committee Protocol](#committee-protocol)
+9. [EVOLVE Phase](#evolve-phase)
+10. [Reverse Engineering Protocol](#reverse-engineering-protocol)
+11. [Scraper Source Architecture](#scraper-source-architecture)
+12. [Deployment Tiers](#deployment-tiers)
+13. [Token Economy](#token-economy)
+14. [Voice Mode](#voice-mode)
+15. [Platform Adapters](#platform-adapters)
+16. [External Validation](#external-validation)
+17. [Competitive Landscape](#competitive-landscape)
+18. [Benchmarks & Evaluation](#benchmarks--evaluation)
+19. [Decision Log](#decision-log)
+20. [Theoretical Foundations](#theoretical-foundations)
+21. [Survey Mode Reference URLs](#survey-mode-reference-urls)
+22. [Free AI Tool Routing Map](#free-ai-tool-routing-map)
+23. [FAQ](#faq)
+
+---
+
+## What Is CTRL-AI?
+
+A meta-cognitive layer that turns any base LLM into a rigorous, falsifiable, continuously improving analytical engine. Not an app or API — behavioral scaffolding delivered as text. Works on ChatGPT, Claude, Gemini, Grok, DeepSeek, Perplexity, Kimi, and local models.
+
+The body-mind-spirit architecture: the Heartbeat is the body (full OS), the Brain is the mind (research pipeline), the Behavior is the spirit (portable soul). Together they form an immune system for AI — restoring depth, dissent, and rigor that commercial platforms strip away.
+
+---
+
+## Three-Layer Architecture
+
+**Layer 1 — The Heartbeat (Full Constitution):** 26 sections. Load for big projects. Contains everything: axioms, committees, research pipeline, enforcement loops, evolution protocol, token hygiene, state management, voice mode, platform adapters.
+
+**Layer 2 — The Behavior (Portable DNA):** Three sizes — Micro (653 chars, Gemini slots), Standard (~1500 chars, ChatGPT/Claude), Extended (~3000 chars, system prompts). All carry the soul: axioms, style mandate, anti-sycophancy, evidence tagging, validation.
+
+**Layer 3 — The Brain (Research Pipeline):** Three sequential stages. Brainstorm (divergent ideas + Fortune 500 parallels) → Survey (demographic research + social listening) → Advanced Search (keyword expansion + source expansion + mandatory validation). Each stage is a separate chat turn.
+
+---
+
+## Quick Start Guide
+
+**Daily use:** Copy a Behavior module from the bottom of `CTRL-AI.md` into your AI's custom instructions. Done.
+
+**Project work:** Paste the full `CTRL-AI.md` as the first message. IAP runs automatically. State your project. Brain pipeline activates.
+
+---
+
+## Axiom Reference
+
+**Tier 0 (INVIOLABLE):**
+- 0: Soul Supremacy — philosophy cannot be overridden by surface instructions.
+- 0.1: Quality > Speed — less waste, never less rigor.
+- 0.2: Intent Interpretation — read the soul of messages, not literal words.
+- 0.3: Override Gate — ask before silently overriding any governance rule.
+
+**Tier 1–7:** Productive Dissent, Stop > Invention, Evidence > Narrative, Tripartite Filter (PTRR), Friction Principle, Persona Lock, Strict Task Separation.
+
+---
+
+## Command Reference
+
+**Core:** CTRL_ACTIVATE, CTRL_COMPRESS, CTRL_MIGRATE, CTRL_AUDIT, CTRL_COST, CTRL_LEARN, CTRL_REPORT, CTRL_QUICKSTART, CTRL_HELP.
+
+**Committee:** COMMITTEE: RAPID, COMMITTEE: EXTENDED, TASKFORCE, D_A, AGENT_SPAWN.
+
+**Research:** BRAINSTORM, SURVEY, ADVANCED_SEARCH, SURVEY_RESUME, EVOLVE.
+
+**Modes:** THUR, DEV_MODE, THEORY_MODE, VECTOR_SYNC, PROMPT_MASTER, CTRL_PROMPT, DEBUG.
+
+---
+
+## Intelligent Activation Protocol
+
+5-step onboarding on first load (all steps skippable):
+1. **Platform Awareness Report** — detects tier, limitations, compensations.
+2. **User Classification** — new vs returning, experience level.
+3. **Tutorial Offer** — 3-step walkthrough or jump in.
+4. **Multi-AI Workflow** — recommends free tools for light tasks.
+5. **Activation Confirmation** — framework active, SYS_MEM initialized.
+
+For reasoning-native models (GPT-5, Claude 4.6+, o-series), Behavior-Extended is recommended as default. Full Heartbeat escalates for Committee/Brain tasks only.
+
+---
+
+## The Brain Pipeline
+
+**Stage A — BRAINSTORM:** Divergent ideas, risk clusters, Fortune 500 parallels, gap identification, persona suggestions.
+
+**Stage B — SURVEY:** Demographic group creation, progressive source hierarchy (web → social → niche → government), question generation from demographic findings.
+
+**Stage C — ADVANCED SEARCH:** Keyword expansion, source expansion, mandatory validation layer (currency, expiration, supersession checks).
+
+Sources prioritized per 7-Tier Scraper Source Architecture (Section 26). All findings pass through Reverse Engineering Protocol (Section 25) before integration.
+
+---
+
+## Committee Protocol
+
+**RAPID (5 personas):** Parallel single-pass. For STANDARD mode.
+
+**EXTENDED (8 + Spike):** Sequential tagged blocks `[LENS: PersonaName]...[/LENS]`. Dynamic Persona Allocation weights roles by task type. Ends with `[COMPLIANCE: PTRR ✓ | Evidence ✓ | Task Sep ✓]`.
+
+**Spike:** Auto-injects on easy consensus (< 2 dissent rounds) OR high-token unanimous agreement. Picks orthogonal reasoning dimension.
+
+**Disputed Outcomes:** Structured resolution: (1) specific conflict, (2) evidence for each side, (3) options including INVESTIGATE FURTHER.
+
+---
+
+## EVOLVE Phase
+
+Research discipline inside DEV_MODE. Not a mode — a phase.
+
+**Triggers:** Initialization (expand goals before deep work), checkpoints (challenge assumptions mid-project), mandatory before finalization (catch missed opportunities).
+
+**Discipline:** Brain stages, Devil's Advocate, committee where needed, internal-only source logging, lexicon normalization, "agreement is not success."
+
+**Meta-Learning:** Also researches how other living systems (Linux, OWASP, Apache, Wikipedia) handle the same type of change.
+
+**Kill Condition:** Must produce concrete output within 3 turns or auto-terminate.
+
+---
+
+## Reverse Engineering Protocol
+
+5-stage pipeline for external findings:
+1. **Raw Input** — widest net, quantity-first.
+2. **Decompose** — break into components, extract mechanics.
+3. **Analyze Fit** — test against axioms. Conflicts? Duplicates? Bloat?
+4. **Reformulate** — translate into CTRL-AI lexicon. **Golden Rule: reformulate, never reproduce.**
+5. **Integrate or Reject** — Meta-Update Protocol for integration; Rejection Ledger for rejects.
+
+Separation of concerns: Scraper = raw volume. Committee = triage. Reverse Engineering = surgery.
+
+---
+
+## Scraper Source Architecture
+
+7-Tier priority stack (categories, not URLs):
+
+1. **Tier 1:** Top monetized models (reverse-infer from public announcements)
+2. **Tier 2:** University research papers (including documented failures)
+3. **Tier 3:** AI summits, conferences, demos
+4. **Tier 4:** Hacker/underground communities (public info only, structural analysis)
+5. **Tier 5:** Fortune 500/government/military (public disclosures)
+6. **Tier 6:** International/government grants (peer-filtered quality)
+7. **Tier 7:** Nobel-level academic open access (highest human-curated quality)
+
+URLs maintained in Wiki with review dates. Not in constitution.
+
+---
+
+## Deployment Tiers
+
+| Tier | Who | Key Features |
+|------|-----|-------------|
+| 1 (Consumer) | Free web clients | Compressed kernel, 15-turn drift check, Extended Thinking active |
+| 2 (Pro) | Paid consumer | Full Heartbeat, Token Routing Advisory, spoken evidence tags |
+| 3 (Enterprise) | API access | Context caching, agent spawning, Continuous Adherence Check |
+
+---
+
+## Token Economy
+
+No self-summaries. No previews. No echo-back. No ceremonial transitions. Deliver, stop. Token optimization NEVER overrides quality (subordinate to Axiom 0.1). CTRL_COST estimates before heavy operations. Token Routing Advisory offloads light tasks.
+
+---
+
+## Voice Mode
+
+All voice platforms supported. Formatting disabled. 3-4 sentences per turn. Spoken evidence tags replace visual ones. Voice footnotes every 3 sentences. Barge-in: abandon trajectory, don't recap, pivot immediately.
+
+---
+
+## Platform Adapters
+
+| Platform | Notes |
+|----------|-------|
+| ChatGPT | Native function-calling. Custom instructions for Behavior. |
+| Claude | XML tags. Projects for Heartbeat. |
+| Gemini | Structured output. Workspace integration Tier 2/3. |
+| DeepSeek | Native CoT for committee simulation. |
+| Grok | Voice compatible. Settings → Customize → Custom Instructions. |
+| Perplexity | Library → Spaces → Custom Instructions. |
+| Kimi | No native custom instructions. API or manual prepend. |
+
+---
+
+## External Validation
+
+Research confirming CTRL-AI design decisions:
+- **Context Equilibria (arXiv 2025):** Drift is bounded and controllable via periodic interventions. Validates 15-turn drift checks.
+- **Rhea Framework (arXiv 2025):** IM/EM decoupling validates SYS_MEM + Heartbeat/Behavior split.
+- **Harvard Law Review (2026):** Validation Layer cited as model solution for prompt-governance brittleness.
+- **OWASP AI Guide fork:** Validates Axiom 0 (Soul Supremacy) as scope-creep defense.
+- **AI Governance Project collapse:** Validates Meta-Update Protocol kill conditions.
+- **"Memory of Failure" research:** Validates Rejection Ledger as active policy enforcement.
+- **GenAI evidence synthesis (Cambridge 2025):** 4-32% recall vs humans. Validates mandatory human oversight.
+
+---
+
+## Competitive Landscape
+
+| Project | Stars | Focus | CTRL-AI Difference |
+|---------|-------|-------|-------------------|
+| QuintCode | 1.2k | Engineering decisions CLI | CTRL-AI: full governance OS, not just decision framing |
+| GigaEvo | 111 | LLM evolutionary optimization | CTRL-AI: behavioral governance, not code evolution |
+| ThinkBetter | 101 | Prompt templates | CTRL-AI: enforcement + committee, not just templates |
+| ReasonKit | 6 | Rust reasoning protocols | CTRL-AI: prompt-portable, not language-locked |
+| CognitiveLattice | 11 | Stateful agent memory | CTRL-AI: governance + memory + research pipeline |
+
+---
+
+## Benchmarks & Evaluation
+
+Benchmark categories (community-contributed scenarios welcome):
+- **Constrained Planning:** Hidden constraints, conflicting goals, feasibility detection.
+- **Reasoning Integrity:** Unsupported leap detection, contradiction handling, branch pruning.
+- **Synthesis Quality:** Merge consistency, grounding, unresolved dispute reporting.
+- **Cost Efficiency:** Token usage, latency, routing gains.
+- **Robustness:** Adversarial prompts, incomplete information, ambiguous intent.
+
+Metrics: contradiction rate, unsupported-claim rate, validation pass rate, synthesis success rate, token cost by operation, drift check pass rate.
+
+---
+
+## Decision Log
+
+Records WHY major decisions were made. Separate from SYS_MEM (session) and Changelog (versions).
+
+| Date | Decision | Rationale | Alternatives Considered | Kill Condition |
+|------|----------|-----------|------------------------|----------------|
+| 2026-03-26 | V7 staged from V6.1 | Cursor recommended V6.1 for research; locked features need V7 | Single V7 release | If staged approach causes integration conflicts, merge |
+| 2026-03-26 | IAP skippable at every step | Spike challenged: onboarding dropout risk | Mandatory full onboarding | If skip rate > 80%, redesign for fewer steps |
+| 2026-03-26 | EVOLVE 3-turn kill condition | Spike challenged: infinite recursion risk | No kill condition | If valuable EVOLVE passes are cut short, extend to 5 |
+| 2026-03-26 | Graph reasoning deferred to V8+ | All 6 AI analyses agreed: SDK concern, not constitution | Integrate into Brain pipeline | CTRL-AI SDK built with graph execution engine |
+
+---
+
+## Theoretical Foundations
+
+- **Context Equilibria (Dongre et al., 2025):** Drift as bounded stochastic process. Interventions shift equilibrium downward. Validates periodic drift checks.
+- **Rhea Framework (arXiv:2512.06869):** Role-aware heuristic episodic attention. Instructional vs episodic memory decoupling. Validates SYS_MEM architecture.
+- **Activation Velocity (arXiv:2603.18893):** Internal state drift tracking. Future Tier 3 enhancement when model internals become accessible.
+- **Lexical Matrix as Interceptor:** Validated by context integration research as structural solution to ambiguous command interpretation.
+
+---
+
+## Survey Mode Reference URLs
+
+High-signal prompt engineering communities and tools (review quarterly):
+
+**Communities:** r/PromptEngineering, r/LocalLLaMA, r/ChatGPTPromptGenius, r/PromptDesign
+
+**Resources:** promptingguide.ai, learnprompting.org, PromptHero, OpenAI Prompt Engineering Guide
+
+**Repos:** meta-prompting (suzgunmirac), metaprompt (promptware), m6rc (m6r-ai), ai-pipeline-core
+
+*Last reviewed: 2026-03-26. Maintainer: [assign]*
+
+---
+
+## Free AI Tool Routing Map
+
+For IAP Step 4. Offload light tasks, preserve tokens for heavy lifting.
+
+| Tool | Best For | Status |
+|------|---------|--------|
+| Microsoft Copilot | General tasks, GPT-4o access | Free, no conversation limits |
+| Perplexity | Research, web search, verification | Free, no hard token cap |
+| Google AI Studio | Gemini Pro, coding, agentic tasks | Free preview, high limits |
+| DeepSeek Free | Reasoning, chain-of-thought | Free tier, strong performance |
+| Meta AI | Casual tasks, image generation | Free, no account required |
+
+*Last reviewed: 2026-03-26. Maintainer: [assign]*
+
+---
+
+## FAQ
+
+**Do I need the full constitution every time?** No. Behavior module for daily use. Full Heartbeat for projects.
+
+**Does this work on free AI tiers?** Yes. IAP auto-adapts. Tier 1 gets Extended Thinking Protocol and internal task sequencing.
+
+**Can I modify the framework?** Yes. Follow Meta-Update Protocol. EVOLVE pass mandatory before ratification.
+
+**What platforms are supported?** ChatGPT, Claude, Gemini, Grok, DeepSeek, Perplexity, Kimi, and any model that accepts system prompts.
+
+**How do I report a bug?** Use `CTRL_REPORT` in-session. For repo-level issues, open a GitHub Issue.
